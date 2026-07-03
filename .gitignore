@@ -1,0 +1,12 @@
+# Frontend
+FrontEnd/node_modules/
+FrontEnd/dist/
+
+# Backend
+BackEnd/target/
+BackEnd/.mvn/wrapper/maven-wrapper.jar
+
+# OS / Editor
+.DS_Store
+.vscode/
+*.log
